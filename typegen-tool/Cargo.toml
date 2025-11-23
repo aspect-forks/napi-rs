@@ -1,0 +1,12 @@
+[package]
+name = "typegen-tool"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+napi-derive-backend = { path = "../crates/backend", features = ["type-def"] }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+
+
+
